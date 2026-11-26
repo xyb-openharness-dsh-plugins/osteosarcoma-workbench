@@ -1,0 +1,5 @@
+- insert:
+    - id: osteosarcoma-main
+      name: "@xyb-community/osteosarcoma-workbench"
+      config:
+        root: !!js dshHomePath('osteosarcoma')

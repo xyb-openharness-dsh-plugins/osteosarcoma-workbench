@@ -1,0 +1,19 @@
+{
+  "packageName": "@xyb-community/osteosarcoma-workbench",
+  "title": "小骨肉宝 · 骨肉瘤全周期随访工作台",
+  "repository": "https://github.com/xyb-openharness-dsh-plugins/osteosarcoma-workbench",
+  "description": "面向骨肉瘤（Osteosarcoma）患者/家长及骨与软组织肿瘤专科随访的全周期个人健康工作台",
+  "slug": "osteosarcoma-workbench",
+  "targetUsers": "骨肉瘤患儿及青年患者/家长、骨与软组织肿瘤专科随访医师",
+  "scenario": "Enneking 分期、MAP 新辅助化疗（HD-MTX 药代解救 + 阿霉素心脏 + 顺铂耳肾毒性）、保肢术后 Huvos 坏死率与肺结节/MSTS 康复全周期随访",
+  "completion": "首诊与分期原话、骨肉瘤全景看板、9大指标分组追踪（含5点一图秀与离散散点）、手术/MAP化疗记录与临床试验精准匹配",
+  "coreFlow": [
+    "建档/导入",
+    "Enneking 分期与 Huvos 坏死率原话",
+    "HD-MTX 药代/肺结节与 MSTS 一图秀",
+    "MAP 化疗/保肢手术记录",
+    "临床试验与科普"
+  ],
+  "layoutMode": "business-first",
+  "businessWidth": 0.68
+}
